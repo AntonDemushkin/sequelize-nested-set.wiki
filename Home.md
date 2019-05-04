@@ -2,7 +2,7 @@ Welcome to the sequelize-nested-set docs!
 
 I'm trying to keep all functions good-documented, but if you're here you definitely need more info about the functions with examples etc.
 
-P.S. Don't forget star this library. That stimulates me to support the library! ⭐️
+P.S. Don't forget star this library. It stimulates me to support the library! ⭐️
 
 # Methods
 
@@ -50,6 +50,42 @@ record.hasChildren(): bool
 ## Test if node has parent
 ```javascript
 record.hasParent(): bool
+```
+
+## Get previous sibling
+Get previous sibling of the node.
+```javascript
+async record.getPrevSibling(options = {}): record|false
+```
+
+## Get next sibling
+Get next sibling of the node.
+```javascript
+async record.getNextSibling(options = {}): record|false
+```
+
+## Get siblings
+Get all siblings of the node including current node or not.
+```javascript
+async record.getSiblings(withCurrentNode = false, options = {}): [record]
+```
+
+## Get first child
+Get first child of the node.
+```javascript
+async record.getFirstChild(options = {}): record|false
+```
+
+## Get last child
+Get last child of the node.
+```javascript
+async record.getLastChild(options = {}): record|false
+```
+
+## Get children
+Get all children of the node.
+```javascript
+async record.getChildren(options = {}): [record]|false
 ```
 
 Docs for other methods soon!
