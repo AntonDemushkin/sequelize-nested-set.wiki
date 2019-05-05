@@ -238,5 +238,3 @@ Delete the node with all its children.
 ```javascript
 async record.delete(options = {})
 ```
-
-Docs for other methods soon!
