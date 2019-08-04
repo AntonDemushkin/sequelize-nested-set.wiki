@@ -1,11 +1,3 @@
-Welcome to the sequelize-nested-set docs!
-
-I'm trying to keep all functions good-documented, but if you're here you definitely need more info about the functions with examples etc.
-
-P.S. Don't forget star this library. It stimulates me to support the library! ⭐️
-
-# Methods (API)
-
 > Let's call the Model as `Model` and the instance of that model as `record`.
 
 ## Create root node
