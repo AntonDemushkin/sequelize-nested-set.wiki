@@ -12,7 +12,7 @@ await newTag.insertAsParentOf(someExistingTag);
 // or another function from the list
 ```
 
-**Warning!** You can use these functions only with records w/o its own place in the tree (w/o `left` and `right` values in other words).
+**Warning!** You can use these functions only with records w/o its own place in the tree (w/o `left` and `right` values in other words). If you need to move the existing records, see [Moving a record](https://github.com/fremail/sequelize-nested-set/wiki/Moving-a-record) page.
 
 > Let's call the Model as Model and the instance of that model as record.
 
