@@ -1,14 +1,14 @@
 To move a record you need to get its instance before.
 
 ```javascript
-const tagToMove = Tag.find(1234);
-const destinationTag = Tag.find(321);
+const tagToMove = await Tag.find(1234);
+const destinationTag = await Tag.find(321);
 
-async tagToMove.moveAsPrevSiblingOf(destinationTag);
+await tagToMove.moveAsPrevSiblingOf(destinationTag);
 // or
-async tagToMove.moveAsLastChildOf(destinationTag);
+await tagToMove.moveAsLastChildOf(destinationTag);
 // or
-async tagToMove.makeRoot();
+await tagToMove.makeRoot();
 // or another function from the list
 ```
 
