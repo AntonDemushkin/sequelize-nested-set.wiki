@@ -6,7 +6,7 @@ I'm trying to keep all functions good-documented, but still I'm working on the d
 
 P.S. Don't forget star this library. It stimulates me to support the library! ⭐️
 
-P.P.S. If you feel like you could help me with the library (writing docs, adding new features, testing, fixing bugs or anything else) - you are welcome! Just email me at fremail@ya.ru if you need any info or have a question.
+P.P.S. If you feel like you could help me with the library (writing docs, adding new features, testing, fixing bugs or anything else) - you are welcome! If you need any info or have a question, just email me at fremail@yandex.com
 
 # Methods (API)
 
