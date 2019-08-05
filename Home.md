@@ -10,7 +10,7 @@ P.P.S. If you feel like you could help me with the library (writing docs, adding
 
 # Methods (API)
 
-I separated the methods into 5 categories to keep it simple. If you just want to get a full list of functions - welcome to [All Methods](https://github.com/fremail/sequelize-nested-set/wiki/All-Methods-(API)) page.
+I separated the methods into 5 categories to keep it simple. If you just want to get a full list of functions - welcome to [All Methods](https://github.com/fremail/sequelize-nested-set/wiki/All-Methods) page.
 
 Categories of the methods:
 - [Creating a record](https://github.com/fremail/sequelize-nested-set/wiki/Creating-a-record) - when you want to **create a new record** e.g. _create root_ or _insert as first child_
