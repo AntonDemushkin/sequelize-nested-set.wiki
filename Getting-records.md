@@ -83,6 +83,7 @@ async record.getDescendants(depth = 0, options = {}): [record]|false
 ```
 
 ## Get parent
+Warning! If you have parentId, then it uses only `options.transaction` and `options.searchPath`.
 ```javascript
 async record.getParent(options = {}): record|false
 ```
